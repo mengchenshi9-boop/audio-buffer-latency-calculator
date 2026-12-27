@@ -36,7 +36,9 @@ export async function api(request,env){
  if(!/^\S+@\S+\.\S+$/.test(email)||email.length>254||!message||message.length>5000)return fail(400)
  const id='msg_'+crypto.randomUUID().replaceAll('-','').slice(0,16)
  const path=typeof data.path==='string'&&data.path.startsWith('/')?data.path.slice(0,250):'/contact/'
- await env.DB.prepare('INSERT INTO shipsite_contact_messages (id,path,payload,created_at) VALUES (?,?,?,?)').bind(id,path,JSON.stringify({name,email,message}),new Date().toISOString()).run()
- return Response.json({ok:true,id})
+ if(!env.DB)return Response.json({ok:false,stored:false},{status:503})
+ const receipt=await env.DB.prepare('INSERT INTO shipsite_contact_messages (id,path,payload,created_at) VALUES (?,?,?,?)').bind(id,path,JSON.stringify({name,email,message}),new Date().toISOString()).run()
+ if(!receipt.success||receipt.meta?.changes!==1)return Response.json({ok:false,stored:false},{status:503})
+ return Response.json({ok:true,stored:true,id})
  }catch{return fail(503)}
 }

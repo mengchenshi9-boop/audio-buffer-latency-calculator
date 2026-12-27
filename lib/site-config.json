@@ -6,389 +6,226 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Audio Buffer Latency Calculator – Free Samples to ms Conversion",
-    "description": "Use Audio Buffer Latency Calculator for free to estimate input and output delay separately, add known overhead and compare the total with a loopback reading.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Audio Buffer Latency Calculator – Free Samples to ms Conversion",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "047acd66dc8b6135ed34f3a4a5538b3f168e9c97c0617b1f47db756eaecd17d6",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:e6602411f5ead8200af9b1a7d49f7d549db5fc44e4ec421c0834c6d436aac68e",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact Audio Buffer Latency Calculator",
-    "description": "Report an unexpected buffer time, suggest a feature or send a privacy request to the site owner.",
-    "index": true,
-    "canonical": "/contact/",
-    "navLabel": "Contact Audio Buffer Latency Calculator",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "2f7827d4258646d73d711de59b8f2836c279f9f2670d9f12274ff7645e682768",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:e49ecf229a8d14de4b4829f086934a01a31ee226e925d431bf9ec169655a863c",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Privacy Policy | Audio Buffer Latency Calculator",
-    "description": "How the calculator handles settings, anonymous usage counts and messages to the owner.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy Policy | Audio Buffer Latency Calculator",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "7911131ce5bf2d5920344d42452943f0f1332596272ce37062b073faa7fce224",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:b0bab1e24ce9c2121359119143f8b4e3c2b914ef270a57493589ec66da51b79c",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of Use | Audio Buffer Latency Calculator",
-    "description": "Read the rules for using the calculator and the limits of its buffer estimates.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "Terms of Use | Audio Buffer Latency Calculator",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "0059bb7241046dc316ae812d80fa46cab68ff3827ff787850f263f024442b1e6",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:a8ce2596b08c42e35fafe6b05a9e6f46e1a45f5e6f0571da80fd136542d5cb4c",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookie Policy | Audio Buffer Latency Calculator",
-    "description": "Which cookies the site allows and how to remove site data from your browser.",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "Cookie Policy | Audio Buffer Latency Calculator",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "91dd88500d640160ab3211fc5d5e790eab25bbbc4259a34d8cf1c178681a1c56",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:283afe933d54af0df1059a483064b82c9beee4082b1623b30fe02728d6011054",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-27"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Audio Buffer Latency Calculator – Free Samples to ms Conversion",
+      "description": "Use Audio Buffer Latency Calculator for free to estimate input and output delay separately, add known overhead and compare the total with a loopback reading.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Audio Buffer Latency Calculator – Free Samples to ms Conversion",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "047acd66dc8b6135ed34f3a4a5538b3f168e9c97c0617b1f47db756eaecd17d6",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:e6602411f5ead8200af9b1a7d49f7d549db5fc44e4ec421c0834c6d436aac68e",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Audio Buffer Latency Calculator",
+      "description": "Report an unexpected buffer time, suggest a feature or send a privacy request to the site owner.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact Audio Buffer Latency Calculator",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "2f7827d4258646d73d711de59b8f2836c279f9f2670d9f12274ff7645e682768",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:e49ecf229a8d14de4b4829f086934a01a31ee226e925d431bf9ec169655a863c",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy | Audio Buffer Latency Calculator",
+      "description": "How the calculator handles settings, anonymous usage counts and messages to the owner.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy Policy | Audio Buffer Latency Calculator",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "7911131ce5bf2d5920344d42452943f0f1332596272ce37062b073faa7fce224",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:b0bab1e24ce9c2121359119143f8b4e3c2b914ef270a57493589ec66da51b79c",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Use | Audio Buffer Latency Calculator",
+      "description": "Read the rules for using the calculator and the limits of its buffer estimates.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms of Use | Audio Buffer Latency Calculator",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "0059bb7241046dc316ae812d80fa46cab68ff3827ff787850f263f024442b1e6",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:a8ce2596b08c42e35fafe6b05a9e6f46e1a45f5e6f0571da80fd136542d5cb4c",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Policy | Audio Buffer Latency Calculator",
+      "description": "Which cookies the site allows and how to remove site data from your browser.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookie Policy | Audio Buffer Latency Calculator",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "91dd88500d640160ab3211fc5d5e790eab25bbbc4259a34d8cf1c178681a1c56",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:283afe933d54af0df1059a483064b82c9beee4082b1623b30fe02728d6011054",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-27"
+    }
+  ],
   "nav": [
-  {
-    "label": "Calculator",
-    "href": "/"
-  }
-],
+    {
+      "label": "Calculator",
+      "href": "/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#ff91b6",
-  "surface": "#fff9fc",
-  "text": "#360e23",
-  "accent": "#88003f",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "navigationModel": "",
-  "radiusFamily": "",
-  "buttonGeometry": "",
-  "surfaceTreatment": "",
-  "sectionSequence": [],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    ""
-  ],
-  "typeScale": 1.28,
-  "headingWeight": 700,
-  "headingCase": "none",
-  "contentMeasure": 72,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#ff91b6",
     "surface": "#fff9fc",
     "text": "#360e23",
     "accent": "#88003f",
-    "secondary": "#ffdaea",
-    "gradient": {
-      "angle": 195,
-      "from": "#f180a8",
-      "to": "#db6692"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "navigationModel": "",
+    "radiusFamily": "",
+    "buttonGeometry": "",
+    "surfaceTreatment": "",
+    "sectionSequence": [],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      ""
+    ],
+    "typeScale": 1.28,
+    "headingWeight": 700,
+    "headingCase": "none",
+    "contentMeasure": 72,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#ff91b6",
+      "surface": "#fff9fc",
+      "text": "#360e23",
+      "accent": "#88003f",
+      "secondary": "#ffdaea",
+      "gradient": {
+        "angle": 195,
+        "from": "#f180a8",
+        "to": "#db6692"
+      },
+      "font": "'DM Sans', sans-serif",
+      "headingFont": "'Space Grotesk', sans-serif"
     },
-    "font": "'DM Sans', sans-serif",
-    "headingFont": "'Space Grotesk', sans-serif"
-  },
-  "variantDefaults": {
-    "primary": "",
-    "secondary": "",
-    "notready": "",
-    "input": "",
-    "select": "",
-    "slider": "",
-    "uploadArea": "",
-    "actions": "",
-    "tool": ""
-  },
-  "aestheticDirection": "",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1,
-      "section": 1
+    "variantDefaults": {
+      "primary": "",
+      "secondary": "",
+      "notready": "",
+      "input": "",
+      "select": "",
+      "slider": "",
+      "uploadArea": "",
+      "actions": "",
+      "tool": ""
     },
-    "textureOpacity": 0
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1,
+        "section": 1
+      },
+      "textureOpacity": 0
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "How buffer time adds up",
+      "lede": "You can estimate round trip latency even when the input buffer and output buffer differ in size."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "How buffer time adds up",
-    "lede": "You can estimate round trip latency even when the input buffer and output buffer differ in size."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
   "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
-      },
-      {
-        "type": "stack",
-        "children": [
-          {
-            "type": "hero"
-          },
-          {
-            "type": "tool",
-            "variant": "三数横排，确认后同框接上按毫秒比例拼接的往返轨",
-            "capability": "buffer-time"
-          }
-        ]
-      },
-      {
-        "type": "prose",
-        "source": "tool"
-      },
-      {
-        "type": "steps",
-        "source": "formula"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "prose",
-            "source": "check",
-            "span": 7
-          },
-          {
-            "type": "media",
-            "source": "check",
-            "span": 5
-          }
-        ]
-      },
-      {
-        "type": "faq"
-      },
-      {
-        "type": "actions",
-        "source": "closing"
-      },
-      {
-        "type": "footer"
-      }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "group",
-          "variant": "站点联系表单和发送状态",
-          "children": [
-            {
-              "type": "prose",
-              "source": "results"
-            },
-            {
-              "type": "prose",
-              "source": "requests"
-            }
-          ]
-        },
-        {
-          "type": "prose",
-          "source": "hardware"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "counts"
-        },
-        {
-          "type": "prose",
-          "source": "messages"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "use"
-        },
-        {
-          "type": "prose",
-          "source": "limits"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "categories"
-        },
-        {
-          "type": "prose",
-          "source": "clear"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
     "root": {
       "type": "shell",
       "children": [
@@ -443,148 +280,321 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "group",
+            "variant": "站点联系表单和发送状态",
+            "children": [
+              {
+                "type": "prose",
+                "source": "results"
+              },
+              {
+                "type": "prose",
+                "source": "requests"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "hardware"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "counts"
+          },
+          {
+            "type": "prose",
+            "source": "messages"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "use"
+          },
+          {
+            "type": "prose",
+            "source": "limits"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "categories"
+          },
+          {
+            "type": "prose",
+            "source": "clear"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "stack",
+            "children": [
+              {
+                "type": "hero"
+              },
+              {
+                "type": "tool",
+                "variant": "三数横排，确认后同框接上按毫秒比例拼接的往返轨",
+                "capability": "buffer-time"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "tool"
+          },
+          {
+            "type": "steps",
+            "source": "formula"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "prose",
+                "source": "check",
+                "span": 7
+              },
+              {
+                "type": "media",
+                "source": "check",
+                "span": 5
+              }
+            ]
+          },
+          {
+            "type": "faq"
+          },
+          {
+            "type": "actions",
+            "source": "closing"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [],
   "toolSpecs": [
-  {
-    "id": "buffer-time",
-    "title": "Audio Buffer Latency Calculator",
-    "jtbd": "按正采样率分别把两个正整数样数乘1000除以频率，未舍入值加非负开销后才显示两位小数，另将可选目标毫秒乘频率除1000反算样数。",
-    "inputs": [
-      {
-        "id": "rate",
-        "kind": "number",
-        "label": "Sample rate (Hz)",
-        "required": true
-      },
-      {
-        "id": "incoming",
-        "kind": "number",
-        "label": "Input buffer (samples)",
-        "required": true
-      },
-      {
-        "id": "outgoing",
-        "kind": "number",
-        "label": "Output buffer (samples)",
-        "required": true
-      },
-      {
-        "id": "extra",
-        "kind": "number",
-        "label": "Overhead (ms)"
-      },
-      {
-        "id": "target",
-        "kind": "number",
-        "label": "Time to convert (ms)"
-      }
-    ],
-    "output": {
-      "label": "Estimated round trip",
-      "description": "总毫秒、输入、输出、开销与精确代入式，目标时间独立换算。"
-    },
-    "acceptance": [
-      {
-        "id": "equal",
-        "given": {
-          "rate": "48000",
-          "incoming": "128",
-          "outgoing": "128",
-          "extra": "0"
+    {
+      "id": "buffer-time",
+      "title": "Audio Buffer Latency Calculator",
+      "jtbd": "按正采样率分别把两个正整数样数乘1000除以频率，未舍入值加非负开销后才显示两位小数，另将可选目标毫秒乘频率除1000反算样数。",
+      "inputs": [
+        {
+          "id": "rate",
+          "kind": "number",
+          "label": "Sample rate (Hz)",
+          "required": true
         },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "5.33 ms"
-          },
-          {
-            "kind": "contains",
-            "value": "2.67 ms"
-          }
-        ]
-      },
-      {
-        "id": "unequal",
-        "given": {
-          "rate": "48000",
-          "incoming": "64",
-          "outgoing": "256",
-          "extra": "1.5",
-          "target": "3"
+        {
+          "id": "incoming",
+          "kind": "number",
+          "label": "Input buffer (samples)",
+          "required": true
         },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "8.17 ms"
+        {
+          "id": "outgoing",
+          "kind": "number",
+          "label": "Output buffer (samples)",
+          "required": true
+        },
+        {
+          "id": "extra",
+          "kind": "number",
+          "label": "Overhead (ms)"
+        },
+        {
+          "id": "target",
+          "kind": "number",
+          "label": "Time to convert (ms)"
+        }
+      ],
+      "output": {
+        "label": "Estimated round trip",
+        "description": "总毫秒、输入、输出、开销与精确代入式，目标时间独立换算。"
+      },
+      "acceptance": [
+        {
+          "id": "equal",
+          "given": {
+            "rate": "48000",
+            "incoming": "128",
+            "outgoing": "128",
+            "extra": "0"
           },
-          {
-            "kind": "contains",
-            "value": "144 samples"
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "5.33 ms"
+            },
+            {
+              "kind": "contains",
+              "value": "2.67 ms"
+            }
+          ]
+        },
+        {
+          "id": "unequal",
+          "given": {
+            "rate": "48000",
+            "incoming": "64",
+            "outgoing": "256",
+            "extra": "1.5",
+            "target": "3"
           },
-          {
-            "kind": "contains",
-            "value": "1.33 ms"
-          }
-        ]
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Your settings stay in this browser."
-  }
-],
-  "runtimeRequirements": {"requiresCapability":false,"requiredCapabilityOperations":[],"requiresAuth":false,"requiresBilling":false},
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "8.17 ms"
+            },
+            {
+              "kind": "contains",
+              "value": "144 samples"
+            },
+            {
+              "kind": "contains",
+              "value": "1.33 ms"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Your settings stay in this browser."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": false,
+    "requiredCapabilityOperations": [],
+    "requiresAuth": false,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "54fa807474ccc649fe027b88edaf08c615e27921897bbed9630b0bfd01cc11a4",
   "assetPlan": [],
   "recipeCss": ":root{--background:#ff91b6;--surface:#fff9fc;--surface-alt:#ffdaea;--text:#360e23;--accent:#88003f;--on-accent:#ffffff;--line:#895268;--radius:20px}body{background:var(--background);color:var(--text);font-family:'DM Sans',sans-serif}h1,h2,h3,strong{font-family:'Space Grotesk',sans-serif;font-weight:700}input,select,textarea{background:white;color:var(--text);border:2px solid var(--line);border-radius:8px;font-variant-numeric:tabular-nums}input:hover,select:hover,textarea:hover{border-color:var(--accent)}:focus-visible{outline:3px solid #360e23;outline-offset:3px}.ss-primary{background:var(--accent);color:white;border-radius:8px}.ss-primary:hover{background:#65002f}.ss-primary:active{background:#480021;transform:translateY(2px)}:disabled,[aria-disabled=true]{opacity:.55}a,summary{color:inherit;text-decoration:underline}a:hover,summary:hover{color:#68002c;text-decoration-thickness:3px}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "buffer-time"
+    "executableCapabilityIds": [
+      "buffer-time"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Calculator",
-    "links": [
-      {
-        "label": "Audio Buffer Latency Calculator",
-        "href": "/"
-      },
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Policies",
-    "links": [
-      {
-        "label": "Privacy policy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms of use",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookie policy",
-        "href": "/cookies/"
-      }
-    ]
-  }
-],
+    {
+      "title": "Calculator",
+      "links": [
+        {
+          "label": "Audio Buffer Latency Calculator",
+          "href": "/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Policies",
+      "links": [
+        {
+          "label": "Privacy policy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of use",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookie policy",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
   "footerNote": "An independent calculator run by its owner."
 }
