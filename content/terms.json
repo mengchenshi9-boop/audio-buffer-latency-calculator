@@ -1,0 +1,25 @@
+{
+  "title": "Terms of Use | Audio Buffer Latency Calculator",
+  "description": "Read the rules for using the calculator and the limits of its buffer estimates.",
+  "h1": "Terms of use",
+  "heroText": "Audio Buffer Latency Calculator is an independent site run by its owner. It has no affiliation with the brands it names.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "use",
+      "title": "Acceptable use",
+      "body": "Use the [calculator](/) lawfully. The owner may suspend or end access for attempts to disrupt the service, bypass safeguards or send spam."
+    },
+    {
+      "id": "limits",
+      "title": "Warranty and liability",
+      "body": "The owner doesn’t guarantee uninterrupted access or that estimates will match your equipment. To the extent permitted by law, the owner isn’t liable for losses from relying on estimates; mandatory consumer rights remain intact."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of use",
+    "url": "https://site.example/terms/"
+  }
+}

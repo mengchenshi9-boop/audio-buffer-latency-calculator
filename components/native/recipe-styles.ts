@@ -1,0 +1,6 @@
+// The site's own visual recipe, written by the design stage and owned by the
+// site's engineer from then on. PageRenderer links it in every page's <head>.
+// The page's geometry is the platform's layout kit (app/frame.css); the site's
+// look is this recipe and the styles its engineer writes. Rules that fetch,
+// execute or cover the page are not allowed in it.
+export const recipeStyles: string = ":root{--background:#ff91b6;--surface:#fff9fc;--surface-alt:#ffdaea;--text:#360e23;--accent:#88003f;--on-accent:#ffffff;--line:#895268;--radius:20px}body{background:var(--background);color:var(--text);font-family:'DM Sans',sans-serif}h1,h2,h3,strong{font-family:'Space Grotesk',sans-serif;font-weight:700}input,select,textarea{background:white;color:var(--text);border:2px solid var(--line);border-radius:8px;font-variant-numeric:tabular-nums}input:hover,select:hover,textarea:hover{border-color:var(--accent)}:focus-visible{outline:3px solid #360e23;outline-offset:3px}.ss-primary{background:var(--accent);color:white;border-radius:8px}.ss-primary:hover{background:#65002f}.ss-primary:active{background:#480021;transform:translateY(2px)}:disabled,[aria-disabled=true]{opacity:.55}a,summary{color:inherit;text-decoration:underline}a:hover,summary:hover{color:#68002c;text-decoration-thickness:3px}";

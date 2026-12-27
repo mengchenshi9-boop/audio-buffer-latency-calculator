@@ -1,0 +1,30 @@
+{
+  "title": "Contact Audio Buffer Latency Calculator",
+  "description": "Report an unexpected buffer time, suggest a feature or send a privacy request to the site owner.",
+  "h1": "Contact the site owner",
+  "heroText": "Use this form to write to the owner of Audio Buffer Latency Calculator. There’s no set reply time.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "results",
+      "title": "Report a calculation error",
+      "body": "Include the sample rate, both sample counts, any overhead and the result you expected alongside what the [calculator](/) showed. Leave out private recordings."
+    },
+    {
+      "id": "requests",
+      "title": "Other requests",
+      "body": "For a feature suggestion, describe the recording task you couldn’t complete. For a [privacy request](/privacy/), identify the message and the change you want."
+    },
+    {
+      "id": "hardware",
+      "title": "Equipment support",
+      "body": "The owner can’t diagnose your audio interface. Contact its manufacturer for driver or hardware issues."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact the site owner",
+    "url": "https://site.example/contact/"
+  }
+}

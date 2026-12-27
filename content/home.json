@@ -1,0 +1,156 @@
+{
+  "title": "Audio Buffer Latency Calculator – Free Samples to ms Conversion",
+  "description": "Use Audio Buffer Latency Calculator for free to estimate input and output delay separately, add known overhead and compare the total with a loopback reading.",
+  "h1": "Audio Buffer Latency Calculator",
+  "heroText": "Audio Buffer Latency Calculator converts samples to milliseconds in your browser for free, with no sign-up. You can estimate round trip latency even when the input buffer and output buffer differ in size.",
+  "ctas": [
+    {
+      "label": "Calculate another buffer time",
+      "href": "/#tool",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Match your session",
+      "body": "Use the active sample rate from your recording software: 44.1 kHz, 48 kHz, 96 kHz or 192 kHz. If one driver buffer size applies in both directions, use that count for each side.",
+      "items": [
+        {
+          "title": "Counting blocks",
+          "body": "Multiply the number of blocks by the samples per block for each direction. Two blocks of 64 samples count as 128 samples on that side."
+        },
+        {
+          "title": "Missing values",
+          "body": "Use positive whole sample counts. If either count is missing or invalid, correct it before calculating a total."
+        }
+      ]
+    },
+    {
+      "id": "formula",
+      "title": "How buffer time adds up",
+      "body": "For each direction, milliseconds = samples ÷ sample rate in Hz × 1,000. Dividing by [samples per second](https://developer.mozilla.org/en-US/docs/Web/API/AudioBuffer/sampleRate) gives the [buffer duration in seconds](https://developer.mozilla.org/en-US/docs/Web/API/AudioBuffer/duration) before the conversion to milliseconds.",
+      "steps": [
+        {
+          "title": "Start with the input",
+          "body": "Suppose your session runs at 48,000 Hz. An input of 64 samples takes 64 ÷ 48,000 × 1,000, or about 1.33 ms. That’s the time represented by one incoming block."
+        },
+        {
+          "title": "Work out the output",
+          "body": "For 256 samples going out, the same calculation gives 5.33 ms. Doubling the input time would miss the longer wait on the playback side."
+        },
+        {
+          "title": "Add only extra delay",
+          "body": "Add both unrounded times and any known overhead in milliseconds. Use zero if you have no separate figure. With 1.50 ms of extra delay, the estimate is 8.17 ms."
+        },
+        {
+          "title": "Check the last digit",
+          "body": "Round only for display, to the nearest hundredth of a millisecond. Adding the displayed parts by hand gives 8.16 ms here because both buffer times rounded down."
+        }
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Check your latency target",
+      "body": "Compare the estimate with your session’s time budget. For actual audio interface latency, follow the manufacturer’s instructions for a loopback test that sends audio out and records its return.",
+      "items": [
+        {
+          "title": "Comparing a measured result",
+          "body": "Use a reading from the same settings as a separate comparison. Adding the full measurement as overhead would count the buffers twice."
+        },
+        {
+          "title": "Unexpected arithmetic",
+          "body": "If the numbers still don’t add up, [report a calculation issue](/contact/)."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Try another buffer size",
+      "body": "Keep the rate fixed to isolate the effect of a different sample count."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Which time matters for playback alone?",
+      "answer": "Read the output time for the outgoing buffer’s contribution. Playback of an existing recording doesn’t require a new microphone input."
+    },
+    {
+      "question": "How many samples fit in 3 ms?",
+      "answer": "Multiply milliseconds by the rate in Hz and divide by 1,000. At 48 kHz, 3 ms corresponds to 144 samples."
+    },
+    {
+      "question": "Should I double the count for stereo?",
+      "answer": "No. A [sample frame](https://developer.mozilla.org/en-US/docs/Web/API/AudioBuffer/length) covers the same instant across channels. Use the count per channel."
+    },
+    {
+      "question": "What happens if I double the rate?",
+      "answer": "The same block lasts half as long. For example, 96 samples take 2.00 ms at 48 kHz and 1.00 ms at 96 kHz."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Audio Buffer Latency Calculator",
+        "url": "https://site.example/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Audio Buffer Latency Calculator",
+            "item": "https://site.example/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which time matters for playback alone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Read the output time for the outgoing buffer’s contribution. Playback of an existing recording doesn’t require a new microphone input."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many samples fit in 3 ms?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Multiply milliseconds by the rate in Hz and divide by 1,000. At 48 kHz, 3 ms corresponds to 144 samples."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Should I double the count for stereo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A sample frame covers the same instant across channels. Use the count per channel."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if I double the rate?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The same block lasts half as long. For example, 96 samples take 2.00 ms at 48 kHz and 1.00 ms at 96 kHz."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

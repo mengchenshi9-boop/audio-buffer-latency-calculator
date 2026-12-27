@@ -1,0 +1,25 @@
+{
+  "title": "Cookie Policy | Audio Buffer Latency Calculator",
+  "description": "Which cookies the site allows and how to remove site data from your browser.",
+  "h1": "Cookie policy",
+  "heroText": "The site permits only cookies needed for the page to work.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "categories",
+      "title": "Cookie categories",
+      "body": "There are no advertising or tracking cookies. [Anonymous usage counts](/privacy/) don’t require cookie consent."
+    },
+    {
+      "id": "clear",
+      "title": "Remove stored cookies",
+      "body": "To withdraw permission for stored cookies, clear this site’s data in your browser’s privacy settings. You can also block future cookies there."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Cookie policy",
+    "url": "https://site.example/cookies/"
+  }
+}

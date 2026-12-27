@@ -1,0 +1,25 @@
+{
+  "title": "Privacy Policy | Audio Buffer Latency Calculator",
+  "description": "How the calculator handles settings, anonymous usage counts and messages to the owner.",
+  "h1": "Privacy policy",
+  "heroText": "Your browser uses your audio settings only to calculate the requested times. The site keeps no copy of your calculation after the request.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "counts",
+      "title": "Anonymous counts",
+      "body": "The site counts page views and completed conversions to understand usage. These counts exclude your settings and use no personal identifiers or device storage."
+    },
+    {
+      "id": "messages",
+      "title": "Messages and your rights",
+      "body": "The site stores messages and any contact details you send for the owner to review and respond to your request. [Contact the owner](/contact/) to request access, correction or deletion."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy policy",
+    "url": "https://site.example/privacy/"
+  }
+}

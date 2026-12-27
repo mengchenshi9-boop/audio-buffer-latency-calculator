@@ -1,0 +1,16 @@
+{
+  "name": "",
+  "short_name": "",
+  "description": "",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ff91b6",
+  "theme_color": "#ff91b6",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
