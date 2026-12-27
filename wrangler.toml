@@ -22,6 +22,11 @@ binding = "CF_VERSION_METADATA"
 NEXT_PUBLIC_SITE_URL = "https://prj-35824f36-18f-audio-buffer-la.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
 
+[[d1_databases]]
+binding = "DB"
+database_name = "audio-buffer-latency-calculator-local"
+migrations_dir = "migrations"
+
 [env.preview]
 name = "audio-buffer-latency-calculator-preview"
 workers_dev = true
@@ -61,3 +66,13 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-35824f36-18f-audio-buffer-la.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "audio-buffer-latency-calculator-preview"
+migrations_dir = "migrations"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "audio-buffer-latency-calculator-production"
+migrations_dir = "migrations"
